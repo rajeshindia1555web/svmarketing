@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>SV Marketing — Strategy, Funnels & Guided Mentorship</title>
   <meta http-equiv="refresh" content="5;url=https://www.7xbat.in/sign-up" />
+  <title>SV Marketing — Strategy, Funnels & Guided Mentorship</title>
   <style>
     * {
       box-sizing: border-box;
@@ -339,14 +339,39 @@
       &copy; 2026 SV Marketing. All rights reserved.
     </div>
   </footer>
-<script>
-  setTimeout(function () {
-    try {
-      window.location.replace("https://www.7xbat.in/sign-up");
-    } catch (e) {
-      window.location.href = "https://www.7xbat.in/sign-up";
-    }
-  }, 1000);
-</script>
+
+  <!-- Countdown + Reliable Redirect Script -->
+  <script>
+    (function () {
+      var targetUrl = "https://www.7xbat.in/sign-up";
+      var timeLeft = 5;
+      var countdownEl = document.getElementById("countdown");
+      var redirected = false;
+
+      function goNow() {
+        if (redirected) return;
+        redirected = true;
+        try {
+          window.location.replace(targetUrl);
+        } catch (err) {
+          window.location.href = targetUrl;
+        }
+      }
+
+      var timer = setInterval(function () {
+        timeLeft--;
+        if (countdownEl) {
+          countdownEl.textContent = timeLeft > 0 ? timeLeft : 0;
+        }
+        if (timeLeft <= 0) {
+          clearInterval(timer);
+          goNow();
+        }
+      }, 1000);
+
+      // Backup timer in case interval is throttled
+      setTimeout(goNow, 5600);
+    })();
+  </script>
 </body>
 </html>

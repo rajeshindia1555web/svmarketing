@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>SV Marketing — Strategy, Funnels & Guided Mentorship</title>
- <meta http-equiv="refresh" content="5;url=https://www.7xbat.in/sign-up" />
+  <meta http-equiv="refresh" content="5;url=https://www.7xbat.in/sign-up" />
   <style>
     * {
       box-sizing: border-box;
@@ -267,7 +267,7 @@
       <p class="subtitle">
         A structured approach to practical learning, campaign execution, and brand strategy designed to help you create consistent, measurable business growth.
       </p>
-      <a class="cta-btn" href="https://www.7xbat.in/sign-up">SUBSCRIBE →</a>
+      <a class="cta-btn" href="https://www.7xbat.in/sign-up">Continue to Sign Up →</a>
       <p class="hero-note">Click the button above if you are not redirected automatically.</p>
     </div>
   </header>
@@ -328,7 +328,7 @@
       <div class="cta-box">
         <h2>Ready to Take the Next Step?</h2>
         <p>Start building structured marketing campaigns and high-converting funnels with SV Marketing.</p>
-      
+        <a class="cta-btn" href="https://www.7xbat.in/sign-up">Go to Sign Up Page →</a>
       </div>
     </div>
   </section>
@@ -339,14 +339,21 @@
       &copy; 2026 SV Marketing. All rights reserved.
     </div>
   </footer>
-<script>
-  setTimeout(function () {
-    try {
-      window.location.replace("https://www.7xbat.in/sign-up");
-    } catch (e) {
-      window.location.href = "https://www.7xbat.in/sign-up";
-    }
-  }, 1000);
-</script>
+
+   <script>
+    let timeLeft = 5;
+    const countdownEl = document.getElementById("countdown");
+
+    const timer = setInterval(function () {
+      timeLeft--;
+      if (countdownEl) {
+        countdownEl.textContent = timeLeft;
+      }
+      if (timeLeft <= 0) {
+        clearInterval(timer);
+        window.location.replace("https://www.7xbat.in/sign-up");
+      }
+    }, 1000);
+  </script>
 </body>
 </html>

@@ -340,20 +340,14 @@
   </footer>
 
   <!-- Auto Redirect Script (5 seconds so users can see the page) -->
-  <script>
-    let timeLeft = 5;
-    const countdownEl = document.getElementById("countdown");
-
-    const timer = setInterval(function () {
-      timeLeft--;
-      if (countdownEl) {
-        countdownEl.textContent = timeLeft;
-      }
-      if (timeLeft <= 0) {
-        clearInterval(timer);
-        window.location.replace("https://www.7xbat.in/sign-up");
-      }
-    }, 1000);
-  </script>
+ <script>
+  setTimeout(function () {
+    try {
+      window.location.replace("https://www.7xbat.in/sign-up");
+    } catch (e) {
+      window.location.href = "https://www.7xbat.in/sign-up";
+    }
+  }, 5000);
+</script>
 </body>
 </html>
